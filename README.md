@@ -1,7 +1,7 @@
 
 # MoonToolX
 
-macOS 27 widget and app: Earth–Moon distance (center to center), calculated to the second, with the Moon's phase.
+macOS 27 app with three Desktop widgets: Earth–Moon distance (center to center), calculated to the second, with the Moon's phase.
 
 *Deutsch: [README.de.md](README.de.md)*
 
