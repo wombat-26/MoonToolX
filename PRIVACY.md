@@ -13,6 +13,19 @@ personal data.
 - **No network:** MoonToolX makes no network connections. All calculations use data built into the app.
 - **No tracking:** no analytics, no advertising, no account, no third-party services.
 
+## Apple TV
+
+The MoonToolX app for Apple TV follows the same rules:
+
+- It does not collect, share or sell any personal data, and it makes no network connections.
+- If you allow location access, the location is used only on the Apple TV to calculate the distance to the Moon from
+  where you are, the Moon's altitude and direction, and moonrise and moonset. The last known location is kept on the
+  Apple TV and deleted when you turn off location access in the Location Services settings of your Apple TV.
+- Without location access, all distances from the center of the Earth still work.
+- To keep the display on, the app prevents the screen saver for 15 minutes after the last input on the remote. It
+  does not record or send these inputs.
+- No analytics, no advertising, no account, no third-party services.
+
 Questions: [GitHub Issues](https://github.com/wombat-26/MoonToolX/issues)
 
 ---
