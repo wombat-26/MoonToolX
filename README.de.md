@@ -1,6 +1,6 @@
 # MoonToolX
 
-macOS-27-App mit drei Desktop-Widgets: Entfernung Erde–Mond (Mittelpunkte), sekundengenau berechnet, Faltblattanzeige, mit Mondphase.
+App für macOS 26 und neuer mit drei Desktop-Widgets: Entfernung Erde–Mond (Mittelpunkte), sekundengenau berechnet, Faltblattanzeige, mit Mondphase.
 
 *English: [README.md](README.md)*
 
