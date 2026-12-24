@@ -1,13 +1,15 @@
 
 # MoonToolX
 
-macOS 26 (or later) app with three Desktop widgets: Earth–Moon distance (center to center), calculated to the second, with the Moon's phase.
+macOS 26 (or later) app with three Desktop widgets, and an app for Apple TV: Earth–Moon distance (center to center), calculated to the second, with the Moon's phase.
 
 *Deutsch: [README.de.md](README.de.md)*
 
 ![MoonToolX main window with split-flap display of the distance, Moon image with supermoon badge, and distance chart over ±14 days](docs/MoonTool.png)
 
 **Download:** [MoonToolX 1.0 (notarized DMG)](https://github.com/wombat-26/MoonToolX/releases/latest)
+
+**Apple TV:** [MoonToolX on the App Store](https://apps.apple.com/app/id6849630233?platform=tv) (tvOS 26 or later). A large display for the TV, with the same calculations; swipe through the distance chart with the remote.
 
 - **Ephemeris:** JPL DE440 (2021, current JPL planetary and lunar ephemeris), geocentric Moon as
   Chebyshev series (`Shared/moon_de440.bin`, 2020–2099). Computational deviation from DE440 below 1 mm; UTC → TT with 69.184 s.

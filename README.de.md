@@ -1,12 +1,14 @@
 # MoonToolX
 
-App für macOS 26 und neuer mit drei Desktop-Widgets: Entfernung Erde–Mond (Mittelpunkte), sekundengenau berechnet, Faltblattanzeige, mit Mondphase.
+App für macOS 26 und neuer mit drei Desktop-Widgets sowie App für Apple TV: Entfernung Erde–Mond (Mittelpunkte), sekundengenau berechnet, Faltblattanzeige, mit Mondphase.
 
 *English: [README.md](README.md)*
 
 ![MoonToolX-Hauptfenster mit Fallblattanzeige der Entfernung, Mondbild mit Supermond-Kennzeichnung und Entfernungsverlauf über ±14 Tage](docs/MoonTool.png)
 
 **Download:** [MoonToolX 1.0 (notarisiertes DMG)](https://github.com/wombat-26/MoonToolX/releases/latest)
+
+**Apple TV:** [MoonToolX im App Store](https://apps.apple.com/app/id6849630233?platform=tv) (tvOS 26 und neuer). Große Anzeige für den Fernseher mit denselben Berechnungen; mit der Fernbedienung durch den Entfernungsverlauf streichen.
 
 - **Ephemeride:** JPL DE440 (2021, aktueller Stand der JPL-Planeten- und Mondephemeriden), geozentrischer Mond als
   Tschebyschow-Reihen (`Shared/moon_de440.bin`, 2020–2099). Rechnerische Abweichung zur DE440 unter 1 mm; UTC → TT mit 69,184 s.
