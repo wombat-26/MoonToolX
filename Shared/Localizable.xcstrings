@@ -921,6 +921,46 @@
         }
       }
     },
+    "Altitude above sea level" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Höhe über dem Meeresspiegel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altitud sobre el nivel del mar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altitude au-dessus du niveau de la mer"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altitudine sul livello del mare"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "海抜"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoogte boven zeeniveau"
+          }
+        }
+      }
+    },
     "Altitude of the Moon’s center above (+) or below (−) the horizon at your Mac’s location, without atmospheric refraction, and compass direction with azimuth (from north through east)." : {
       "localizations" : {
         "de" : {
@@ -997,6 +1037,46 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hoogte van het middelpunt van de maan boven de horizon op je locatie, zonder atmosferische refractie: + boven de horizon, − eronder. Daarnaast de windrichting (N, NNO, NO … NNW) en het azimut in graden, gerekend van noord via oost (oost = 90°, zuid = 180°). Staat de maan onder de horizon, dan geeft de richting aan waar hij zich onder de horizon bevindt."
+          }
+        }
+      }
+    },
+    "Altitude reported by macOS" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von macOS gemeldete Höhe"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altitud indicada por macOS"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altitude indiquée par macOS"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altitudine indicata da macOS"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS から取得した海抜"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoogte volgens macOS"
           }
         }
       }
@@ -1641,6 +1721,46 @@
         }
       }
     },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancelar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulla"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "キャンセル"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuleer"
+          }
+        }
+      }
+    },
     "Change" : {
       "localizations" : {
         "de" : {
@@ -1677,6 +1797,206 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Verandering"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auswählen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies"
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auswählen …"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir…"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選択…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kies…"
+          }
+        }
+      }
+    },
+    "Cities" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Städte"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciudades"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Villes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Città"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "都市"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steden"
+          }
+        }
+      }
+    },
+    "Cities: Wikidata · Elevation: Open-Meteo, Copernicus DEM" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Städte: Wikidata · Höhen: Open-Meteo, Copernicus DEM"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciudades: Wikidata · Altitudes: Open-Meteo, Copernicus DEM"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Villes : Wikidata · Altitudes : Open-Meteo, Copernicus DEM"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Città: Wikidata · Altitudini: Open-Meteo, Copernicus DEM"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "都市：Wikidata · 標高：Open-Meteo, Copernicus DEM"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steden: Wikidata · Hoogten: Open-Meteo, Copernicus DEM"
+          }
+        }
+      }
+    },
+    "City" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stadt"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ciudad"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ville"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Città"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "都市"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stad"
           }
         }
       }
@@ -1841,6 +2161,46 @@
         }
       }
     },
+    "Default: 0 m (sea level)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard: 0 m (Meereshöhe)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por omisión: 0 m (nivel del mar)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Par défaut : 0 m (niveau de la mer)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default: 0 m (livello del mare)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルト：0 m（海面）"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standaard: 0 m (zeeniveau)"
+          }
+        }
+      }
+    },
     "Determining location…" : {
       "localizations" : {
         "de" : {
@@ -1961,42 +2321,42 @@
         }
       }
     },
-    "Distance from your location is accurate to better than 0.1 km, altitude and direction to better than 0.001° (checked against JPL Horizons). You can allow or revoke access in System Settings under **Privacy & Security › Location Services**." : {
+    "Distance from your location is accurate to better than 0.1 km if your altitude above sea level is set correctly, altitude and direction to better than 0.001° (checked against JPL Horizons). You can allow or revoke access in System Settings under **Privacy & Security › Location Services**." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Entfernung vom Standort auf unter 0,1 km, Mondhöhe und Himmelsrichtung auf unter 0,001° genau (Abgleich mit JPL Horizons). Erlauben oder entziehen können Sie den Zugriff in den Systemeinstellungen unter **Datenschutz & Sicherheit › Ortungsdienste**."
+            "value" : "Entfernung vom Standort auf unter 0,1 km genau, wenn Ihre Höhe über dem Meeresspiegel richtig eingestellt ist; Mondhöhe und Himmelsrichtung auf unter 0,001° genau (Abgleich mit JPL Horizons). Erlauben oder entziehen können Sie den Zugriff in den Systemeinstellungen unter **Datenschutz & Sicherheit › Ortungsdienste**."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La distancia desde tu ubicación tiene una precisión mejor que 0,1 km; la altura y la dirección, mejor que 0,001° (comprobado con JPL Horizons). Puedes permitir o revocar el acceso en Ajustes del Sistema, en **Privacidad y seguridad › Localización**."
+            "value" : "La distancia desde tu ubicación tiene una precisión mejor que 0,1 km si tu altitud sobre el nivel del mar está bien definida; la altura y la dirección, mejor que 0,001° (comprobado con JPL Horizons). Puedes permitir o revocar el acceso en Ajustes del Sistema, en **Privacidad y seguridad › Localización**."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La distance depuis votre position est précise à moins de 0,1 km, la hauteur et la direction à moins de 0,001° (vérifié avec JPL Horizons). Vous pouvez autoriser ou révoquer l’accès dans Réglages Système, sous **Confidentialité et sécurité › Service de localisation**."
+            "value" : "La distance depuis votre position est précise à moins de 0,1 km si votre altitude au-dessus du niveau de la mer est correctement définie, la hauteur et la direction à moins de 0,001° (vérifié avec JPL Horizons). Vous pouvez autoriser ou révoquer l’accès dans Réglages Système, sous **Confidentialité et sécurité › Service de localisation**."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La distanza dalla tua posizione ha una precisione migliore di 0,1 km, altezza e direzione migliore di 0,001° (verificato con JPL Horizons). Puoi consentire o revocare l’accesso in Impostazioni di Sistema, in **Privacy e sicurezza › Localizzazione**."
+            "value" : "La distanza dalla tua posizione ha una precisione migliore di 0,1 km se la tua altitudine sul livello del mare è impostata correttamente, altezza e direzione migliore di 0,001° (verificato con JPL Horizons). Puoi consentire o revocare l’accesso in Impostazioni di Sistema, in **Privacy e sicurezza › Localizzazione**."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "現在地からの距離は 0.1 km 未満、高度と方角は 0.001° 未満の精度です（JPL Horizons と照合済み）。アクセスの許可や取り消しは、システム設定の「**プライバシーとセキュリティ › 位置情報サービス**」で行えます。"
+            "value" : "海抜が正しく設定されていれば、現在地からの距離は 0.1 km 未満、高度と方角は 0.001° 未満の精度です（JPL Horizons と照合済み）。アクセスの許可や取り消しは、システム設定の「**プライバシーとセキュリティ › 位置情報サービス**」で行えます。"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De afstand vanaf je locatie is nauwkeurig tot beter dan 0,1 km, hoogte en richting tot beter dan 0,001° (gecontroleerd met JPL Horizons). Je kunt de toegang toestaan of intrekken in Systeeminstellingen bij **Privacy en beveiliging › Locatievoorzieningen**."
+            "value" : "De afstand vanaf je locatie is nauwkeurig tot beter dan 0,1 km als je hoogte boven zeeniveau goed is ingesteld, maanhoogte en richting tot beter dan 0,001° (gecontroleerd met JPL Horizons). Je kunt de toegang toestaan of intrekken in Systeeminstellingen bij **Privacy en beveiliging › Locatievoorzieningen**."
           }
         }
       }
@@ -3244,6 +3604,46 @@
         }
       }
     },
+    "Macs usually don’t know their altitude, so MoonToolX uses 0 m (sea level) by default. To make the distance from your location more accurate, choose **MoonToolX › Settings…** and enter your altitude above sea level, or choose a city nearby to use its altitude. The city’s altitude applies to one point, usually in the center; in hilly cities, yours may differ." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Mac kennt seine Höhe meist nicht, daher rechnet MoonToolX standardmäßig mit 0 m (Meereshöhe). Damit die Entfernung vom Standort genauer wird, wählen Sie **MoonToolX › Einstellungen …** und geben Ihre Höhe über dem Meeresspiegel ein oder wählen eine Stadt in der Nähe, um deren Höhe zu übernehmen. Die Höhe der Stadt gilt für einen Punkt, meist im Zentrum; in hügeligen Städten kann Ihre Höhe abweichen."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Normalmente un Mac no conoce su altitud, por lo que MoonToolX usa 0 m (nivel del mar) por omisión. Para que la distancia desde tu ubicación sea más precisa, selecciona **MoonToolX › Ajustes…** e introduce tu altitud sobre el nivel del mar, o selecciona una ciudad cercana para usar su altitud. La altitud de la ciudad corresponde a un punto, normalmente en el centro; en ciudades con desniveles, la tuya puede ser distinta."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En général, un Mac ne connaît pas son altitude ; MoonToolX utilise donc 0 m (niveau de la mer) par défaut. Pour que la distance depuis votre position soit plus précise, choisissez **MoonToolX › Réglages…** et saisissez votre altitude au-dessus du niveau de la mer, ou choisissez une ville proche pour utiliser son altitude. L’altitude de la ville correspond à un point, généralement au centre ; dans les villes vallonnées, la vôtre peut être différente."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Di solito un Mac non conosce la propria altitudine, quindi MoonToolX usa 0 m (livello del mare) come default. Per rendere più precisa la distanza dalla tua posizione, scegli **MoonToolX › Impostazioni…** e inserisci la tua altitudine sul livello del mare, oppure scegli una città vicina per usarne l’altitudine. L’altitudine della città si riferisce a un punto, di solito in centro; nelle città collinari la tua può essere diversa."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通常、Mac は自身の海抜を取得できないため、MoonToolX はデフォルトで 0 m（海面）を使用します。現在地からの距離をより正確にするには、「**MoonToolX › 設定…**」を選択して海抜を入力するか、近くの都市を選択してその海抜を使用します。都市の海抜は通常は中心部の 1 地点の値です。起伏の多い都市では、実際の海抜と異なることがあります。"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Een Mac kent zijn hoogte meestal niet, daarom gebruikt MoonToolX standaard 0 m (zeeniveau). Om de afstand vanaf je locatie nauwkeuriger te maken, kies je **MoonToolX › Instellingen…** en voer je je hoogte boven zeeniveau in, of kies je een stad in de buurt om de hoogte daarvan te gebruiken. De hoogte van de stad geldt voor één punt, meestal in het centrum; in heuvelachtige steden kan jouw hoogte afwijken."
+          }
+        }
+      }
+    },
     "Micro New Moon" : {
       "localizations" : {
         "de" : {
@@ -4369,6 +4769,46 @@
         }
       }
     },
+    "Other countries" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere Länder"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otros países"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autres pays"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altri paesi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "その他の国"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere landen"
+          }
+        }
+      }
+    },
     "Outside the ephemeris range" : {
       "localizations" : {
         "de" : {
@@ -4649,6 +5089,46 @@
         }
       }
     },
+    "Restore Default" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standard wiederherstellen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurar valor por omisión"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rétablir la valeur par défaut"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina default"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "デフォルトに戻す"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herstel standaardwaarde"
+          }
+        }
+      }
+    },
     "S" : {
       "comment" : "Compass direction",
       "localizations" : {
@@ -4727,6 +5207,46 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ZO"
+          }
+        }
+      }
+    },
+    "Search for a city" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stadt suchen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar una ciudad"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher une ville"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerca una città"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "都市を検索"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoek een stad"
           }
         }
       }
@@ -4847,6 +5367,46 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gezien vanaf je locatie"
+          }
+        }
+      }
+    },
+    "Set your altitude" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Höhe festlegen"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Definir tu altitud"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Définir votre altitude"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impostare l’altitudine"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "海抜を設定する"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je hoogte instellen"
           }
         }
       }
@@ -5210,6 +5770,46 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ZW"
+          }
+        }
+      }
+    },
+    "The altitude is used as soon as MoonToolX can access your location." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Höhe wird verwendet, sobald MoonToolX auf Ihren Standort zugreifen kann."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La altitud se utiliza en cuanto MoonToolX puede acceder a tu ubicación."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’altitude est utilisée dès que MoonToolX peut accéder à votre position."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’altitudine viene utilizzata non appena MoonToolX può accedere alla tua posizione."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "海抜は、MoonToolX が位置情報にアクセスできるようになると使用されます。"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "De hoogte wordt gebruikt zodra MoonToolX toegang heeft tot je locatie."
           }
         }
       }
@@ -6013,6 +6613,46 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "WZW"
+          }
+        }
+      }
+    },
+    "Your altitude changes the distance from your location. The higher the Moon is in the sky, the greater the effect, up to the altitude itself. A city only sets the altitude; your location still comes from Location Services." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ihre Höhe verändert die Entfernung vom Standort. Je höher der Mond am Himmel steht, desto größer ist der Effekt, höchstens so groß wie die Höhe selbst. Eine Stadt legt nur die Höhe fest; Ihr Standort kommt weiterhin von den Ortungsdiensten."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu altitud modifica la distancia desde tu ubicación. Cuanto más alta está la Luna en el cielo, mayor es el efecto, como máximo igual a la propia altitud. Una ciudad solo define la altitud; tu ubicación sigue obteniéndose de Localización."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre altitude modifie la distance depuis votre position. Plus la Lune est haute dans le ciel, plus l’effet est important, au maximum égal à l’altitude elle-même. Une ville définit uniquement l’altitude ; votre position provient toujours du Service de localisation."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La tua altitudine modifica la distanza dalla tua posizione. Più la Luna è alta in cielo, maggiore è l’effetto, al massimo pari all’altitudine stessa. Una città imposta solo l’altitudine; la tua posizione proviene sempre da Localizzazione."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "海抜によって現在地からの距離が変わります。月が空の高い位置にあるほど影響は大きくなり、最大で海抜と同じ値になります。都市を選択すると海抜だけが設定されます。現在地は引き続き位置情報サービスから取得されます。"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je hoogte verandert de afstand vanaf je locatie. Hoe hoger de maan aan de hemel staat, hoe groter het effect, maximaal gelijk aan de hoogte zelf. Een stad bepaalt alleen de hoogte; je locatie komt nog steeds van Locatievoorzieningen."
           }
         }
       }

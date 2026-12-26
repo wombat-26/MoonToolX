@@ -303,15 +303,16 @@
 				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 22;
 				DEVELOPMENT_TEAM = 76X3T92345;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = MoonToolX;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Matthias Eckardt";
 				INFOPLIST_KEY_NSLocationUsageDescription = "MoonToolX uses your location to calculate the distance to the Moon from where you are. Your location stays on your Mac.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "MoonToolX uses your location to calculate the distance to the Moon from where you are. Your location stays on your Mac.";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Matthias Eckardt";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -331,15 +332,16 @@
 				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 22;
 				DEVELOPMENT_TEAM = 76X3T92345;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = MoonToolX;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Matthias Eckardt";
 				INFOPLIST_KEY_NSLocationUsageDescription = "MoonToolX uses your location to calculate the distance to the Moon from where you are. Your location stays on your Mac.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "MoonToolX uses your location to calculate the distance to the Moon from where you are. Your location stays on your Mac.";
-				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 Matthias Eckardt";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",

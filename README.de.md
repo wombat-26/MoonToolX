@@ -22,6 +22,13 @@ App für macOS 26 und neuer mit drei Desktop-Widgets sowie App für Apple TV: En
 - **Entfernung vom Standort:** Mac-Standort (CoreLocation, nur lokal) als WGS84-Punkt, über wahre Sternzeit, Nutation
   (Hauptterme) und Präzession (IAU 1976) ins Bezugssystem der Ephemeride gedreht; dazu Mondhöhe und Himmelsrichtung (Azimut).
   Abgleich mit JPL Horizons (topozentrische Vektoren, drei Orte, 2026–2099): Entfernung unter 0,1 km, Höhe und Azimut unter 0,001°.
+- **Höhe des Standorts:** In den Einstellungen (⌘,) lässt sich die Höhe über dem Meeresspiegel eintragen oder aus einer Liste
+  mit rund 2.300 Städten übernehmen (`App/cities.json`, durchsuchbar nach den Namen in allen App-Sprachen). Standard: 0 m
+  oder die Höhe, die macOS meldet (selten). Von der Stadt stammt nur die Höhe, nicht die Koordinaten. Gerechnet wird sie als
+  Höhe über dem WGS84-Ellipsoid; der Unterschied zum Meeresspiegel liegt weltweit unter 0,11 km (Deutschland: etwa 0,05 km).
+  Städtedaten: [Wikidata](https://www.wikidata.org) (CC0); Höhen: [Open-Meteo](https://open-meteo.com) (CC BY 4.0) auf Basis des
+  Copernicus DEM GLO-90 (© DLR e.V. 2010–2014 und © Airbus Defence and Space GmbH 2014–2018, bereitgestellt im Rahmen von
+  COPERNICUS durch die Europäische Union und die ESA; alle Rechte vorbehalten).
 - **Sonne:** Meeus Kap. 25 (≈ 0,01°) für Phase, Beleuchtung und Phasenzeiten (Minutengenauigkeit).
 - **Widget:** Timeline-Einträge genau zu den Sekunden, in denen die km-Anzeige umspringt, plus ein Eintrag pro Minute.
   Eine Timeline reicht 60 Minuten (24 Reloads/Tag).
@@ -39,6 +46,7 @@ App für macOS 26 und neuer mit drei Desktop-Widgets sowie App für Apple TV: En
 - `Tools/main.swift` – Gegenprüfung gegen DE440-Referenzwerte:
   `swiftc -O Shared/Astronomy.swift Shared/MoonAspect.swift Tools/main.swift -o /tmp/moonverify && /tmp/moonverify`
 - `Tools/make_ephem.py` – erzeugt die Ephemeride neu.
+- `Tools/make_cities.py` – erzeugt die Städteliste neu aus Wikidata und der Open-Meteo Elevation API.
 - Mondkarten `Shared/moon_map_4k.jpg` und `Shared/moon_map_2k.jpg`: aus `lroc_color_poles_4k.tif` und
   `lroc_color_poles_2k.tif` (NASA SVS, CGI Moon Kit) mit
   `sips -s format jpeg -s formatOptions 88 lroc_color_poles_4k.tif --out Shared/moon_map_4k.jpg` (2k: Qualität 90).
@@ -53,6 +61,7 @@ wenn sich ihre jeweilige Quelle ändert.
 |---|---|---|
 | `Tools/main.swift` | nach jeder Änderung an `Shared/Astronomy.swift` oder `Shared/MoonAspect.swift` (Ephemeride, Phasen, Supermond-Logik, Libration) und vor jedem Release als Sicherheitscheck | bei Bedarf, vor jedem Release |
 | `Tools/make_ephem.py` | wenn Zeitraum oder Genauigkeit der Ephemeridendaten geändert werden sollen; die Daten decken nur einen begrenzten Zeitraum ab und müssen danach neu erzeugt werden | praktisch einmalig, später bei Zeitraum-Ende |
+| `Tools/make_cities.py` | wenn sich die Städteauswahl oder die App-Sprachen ändern; braucht eine Netzverbindung, die App selbst nicht | selten |
 | `Tools/make_icon.py` | wenn das Icon-Design geändert wird | selten |
 | `Tools/make_dmg_background.py` | wenn DMG-Design oder -Layout geändert werden (dann auch `Config/dmg/settings.py` prüfen) | selten |
 

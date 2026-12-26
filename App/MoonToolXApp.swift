@@ -3,9 +3,12 @@ import WidgetKit
 
 @main
 struct MoonToolXApp: App {
+    /// Gemeinsam für Hauptfenster und Einstellungen
+    @State private var location = LocationModel()
+
     var body: some Scene {
         WindowGroup("MoonToolX") {
-            ContentView()
+            ContentView(location: location)
                 .frame(width: 920, height: 720)     // feste Fenstergröße, Platz für Vorschau mit Supermond-Plakette
         }
         .windowResizability(.contentSize)
@@ -33,6 +36,10 @@ struct MoonToolXApp: App {
             WidgetPreview()
         }
         .windowResizability(.contentSize)
+
+        Settings {
+            SettingsView(location: location)
+        }
     }
 }
 
@@ -90,7 +97,7 @@ struct ContentView: View {
     private let calculator = MoonCalculator()
     @State private var context: MoonContext?
     @State private var preview: PreviewSelection?
-    @State private var location = LocationModel()
+    let location: LocationModel
 
     var body: some View {
         ZStack {

@@ -69,9 +69,13 @@ struct HelpView: View {
                     Text("MoonToolX follows the macOS appearance (light or dark). If **Reduce motion** is turned on in System Settings under **Accessibility › Motion**, the split-flap display changes without animation.")
                 }
 
+                section("Set your altitude", symbol: "mountain.2") {
+                    Text("Macs usually don’t know their altitude, so MoonToolX uses 0 m (sea level) by default. To make the distance from your location more accurate, choose **MoonToolX › Settings…** and enter your altitude above sea level, or choose a city nearby to use its altitude. The city’s altitude applies to one point, usually in the center; in hilly cities, yours may differ.")
+                }
+
                 section("Accuracy and data", symbol: "scope") {
                     item("Ephemeris", "JPL DE440 (NASA Jet Propulsion Laboratory), valid from 2020 to 2099. The calculation is far more precise than the meters displayed.")
-                    item("Location", "Distance from your location is accurate to better than 0.1 km, altitude and direction to better than 0.001° (checked against JPL Horizons). You can allow or revoke access in System Settings under **Privacy & Security › Location Services**.")
+                    item("Location", "Distance from your location is accurate to better than 0.1 km if your altitude above sea level is set correctly, altitude and direction to better than 0.001° (checked against JPL Horizons). You can allow or revoke access in System Settings under **Privacy & Security › Location Services**.")
                     item("Phase times", "Accurate to about one minute.")
                     item("Moon images", "Calculated for each moment from the LRO/LROC lunar map (NASA Scientific Visualization Studio). They also show libration, the Moon’s slight wobble: in the main window as seen from your location, in the widget as seen from the center of the Earth.")
                     item("Times", "All times use the time zone set in macOS.")
