@@ -6,7 +6,7 @@ App für macOS 26 und neuer mit drei Desktop-Widgets sowie App für Apple TV: En
 
 ![MoonToolX-Hauptfenster mit Fallblattanzeige der Entfernung, Mondbild mit Supermond-Kennzeichnung und Entfernungsverlauf über ±14 Tage](docs/MoonTool.png)
 
-**Download:** [MoonToolX 1.1 (notarisiertes DMG)](https://github.com/wombat-26/MoonToolX/releases/latest), eine Universal-App für Macs mit Apple Chip oder Intel-Prozessor, ab macOS 26
+**Download:** [MoonToolX 1.1 (DMG mit notarisierter App)](https://github.com/wombat-26/MoonToolX/releases/latest), eine Universal-App für Macs mit Apple Chip oder Intel-Prozessor, ab macOS 26
 
 **Apple TV:** [MoonToolX im App Store](https://apps.apple.com/app/id6849630233?platform=tv) (tvOS 26 und neuer). Große Anzeige für den Fernseher mit denselben Berechnungen; mit der Fernbedienung durch den Entfernungsverlauf streichen.
 
