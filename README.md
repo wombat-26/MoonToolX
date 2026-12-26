@@ -7,7 +7,7 @@ macOS 26 (or later) app with three Desktop widgets, and an app for Apple TV: Ear
 
 ![MoonToolX main window with split-flap display of the distance, Moon image with supermoon badge, and distance chart over ±14 days](docs/MoonTool.png)
 
-**Download:** [MoonToolX 1.0 (notarized DMG)](https://github.com/wombat-26/MoonToolX/releases/latest)
+**Download:** [MoonToolX 1.1 (notarized DMG)](https://github.com/wombat-26/MoonToolX/releases/latest), a universal app for Macs with Apple silicon or an Intel processor, macOS 26 or later
 
 **Apple TV:** [MoonToolX on the App Store](https://apps.apple.com/app/id6849630233?platform=tv) (tvOS 26 or later). A large display for the TV, with the same calculations; swipe through the distance chart with the remote.
 
