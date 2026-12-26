@@ -488,7 +488,7 @@ private struct LiveDistancePanel: View {
     private func observerRows(at date: Date) -> some View {
         let title: LocalizedStringKey = "Distance from your location"
         if let observer = location.observer, let topo = calculator.topocentric(at: date, observer: observer) {
-            row(title, "\(Fmt.km(topo.distanceKm)) km", symbol: "location")
+            row(title, "\(Fmt.kmTenths(topo.distanceKm)) km", symbol: "location")
                 .help("Distance from your Mac’s location to the center of the Moon. The higher the Moon, the smaller it is compared with the distance between the centers, by up to one Earth radius (about 6,400 km).")
             row("Altitude · direction",
                 "\(Fmt.altitude(topo.altitudeDeg)) · \(Fmt.compass(topo.azimuthDeg)) (\(Int(topo.azimuthDeg.rounded()) % 360)°)") {

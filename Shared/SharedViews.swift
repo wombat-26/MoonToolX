@@ -9,6 +9,11 @@ enum Fmt {
         Int(value.rounded()).formatted(.number.grouping(.automatic))
     }
 
+    /// Kilometer mit einer Nachkommastelle, z. B. „358.229,4“
+    static func kmTenths(_ value: Double) -> String {
+        value.formatted(.number.precision(.fractionLength(1)).grouping(.automatic))
+    }
+
     /// Mondhöhe mit Vorzeichen, z. B. „+46,0°“ oder „−12,6°“ (unter dem Horizont)
     static func altitude(_ degrees: Double) -> String {
         let value = abs(degrees).formatted(.number.precision(.fractionLength(1)))
