@@ -24,6 +24,13 @@ NAME="MoonToolX-$VERSION-$BUILD"
 DMG=$OUT/$NAME.dmg
 echo "  Version $VERSION (Build $BUILD)"
 
+# App und Widget müssen dieselbe Build-Nummer haben. Weicht sie ab, steht meist eine feste Nummer im Xcode-Projekt.
+WIDGET_BUILD=$(/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$ARCHIVE"/Products/Applications/MoonToolX.app/Contents/PlugIns/*.appex/Contents/Info.plist)
+if [[ "$BUILD" != "$WIDGET_BUILD" ]]; then
+  echo "Abbruch: App hat Build $BUILD, Widget $WIDGET_BUILD. CURRENT_PROJECT_VERSION in project.pbxproj entfernen."
+  exit 1
+fi
+
 echo "▸ Developer-ID-Signatur und Upload zur Notarisierung"
 xcodebuild -exportArchive -archivePath "$ARCHIVE" -exportOptionsPlist Config/ExportOptions-DeveloperID.plist \
   -exportPath "$OUT/upload" -allowProvisioningUpdates -quiet
