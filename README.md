@@ -24,6 +24,13 @@ macOS 26 (or later) app with three Desktop widgets, and an app for Apple TV: Ear
   ephemeris reference frame via apparent sidereal time, nutation (main terms) and precession (IAU 1976); plus the Moon's
   altitude and compass direction (azimuth). Checked against JPL Horizons (topocentric vectors, three locations, 2026–2099):
   distance within 0.1 km, altitude and azimuth within 0.001°.
+- **Altitude of the location:** Settings (⌘,) take the altitude above sea level, typed in or copied from a list of about
+  2,300 cities (`App/cities.json`, searchable by their names in all app languages). Default: 0 m, or the altitude that
+  macOS reports, which is rare. Only the altitude comes from the city, not the coordinates. The altitude is treated as
+  height above the WGS84 ellipsoid; the difference from sea level is below 0.11 km worldwide (Germany: about 0.05 km).
+  City data: [Wikidata](https://www.wikidata.org) (CC0); elevation: [Open-Meteo](https://open-meteo.com) (CC BY 4.0), based on
+  the Copernicus DEM GLO-90 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under
+  COPERNICUS by the European Union and ESA; all rights reserved).
 - **Sun:** Meeus ch. 25 (≈ 0.01°) for phase, illumination and phase times (accurate to the minute).
 - **Widget:** timeline entries exactly at the seconds when the km display changes, plus one entry per minute.
   One timeline covers 60 minutes (24 reloads per day).
@@ -41,6 +48,7 @@ macOS 26 (or later) app with three Desktop widgets, and an app for Apple TV: Ear
 - `Tools/main.swift`: cross-check against DE440 reference values:
   `swiftc -O Shared/Astronomy.swift Shared/MoonAspect.swift Tools/main.swift -o /tmp/moonverify && /tmp/moonverify`
 - `Tools/make_ephem.py`: regenerates the ephemeris.
+- `Tools/make_cities.py`: regenerates the city list from Wikidata and the Open-Meteo Elevation API.
 - Moon maps `Shared/moon_map_4k.jpg` and `Shared/moon_map_2k.jpg`: made from `lroc_color_poles_4k.tif` and
   `lroc_color_poles_2k.tif` (NASA SVS, CGI Moon Kit) with
   `sips -s format jpeg -s formatOptions 88 lroc_color_poles_4k.tif --out Shared/moon_map_4k.jpg` (2k: quality 90).
@@ -55,6 +63,7 @@ when their source changes.
 |---|---|---|
 | `Tools/main.swift` | after every change to `Shared/Astronomy.swift` or `Shared/MoonAspect.swift` (ephemeris, phases, supermoon logic, libration) and before every release as a safety check | as needed, before every release |
 | `Tools/make_ephem.py` | when the time span or accuracy of the ephemeris data should change; the data covers a limited time span and must be regenerated afterwards | practically once, later when the time span ends |
+| `Tools/make_cities.py` | when the city selection or the app languages change; needs a network connection, the app itself does not | rarely |
 | `Tools/make_icon.py` | when the icon design changes | rarely |
 | `Tools/make_dmg_background.py` | when the DMG design or layout changes (then also check `Config/dmg/settings.py`) | rarely |
 

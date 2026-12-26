@@ -10,6 +10,7 @@ personal data.
   device. The last known location is kept on the device so that the values appear immediately at the next start. If
   you turn off location access, MoonToolX deletes it. You can allow or revoke access at any time in the settings of
   your Mac or Apple TV.
+- **Altitude (Mac app):** The altitude or city you set in the settings is stored only on your Mac.
 - **No network:** MoonToolX makes no network connections. All calculations use data built into the app.
 - **No tracking:** no analytics, no advertising, no account, no third-party services.
 
@@ -40,6 +41,7 @@ Servern, gibt sie nicht weiter und verkauft sie nicht.
   nur auf Ihrem Gerät verarbeitet. Der zuletzt bekannte Standort bleibt auf dem Gerät gespeichert, damit die Werte
   beim nächsten Start sofort erscheinen. Wenn Sie den Zugriff auf den Standort abschalten, löscht MoonToolX ihn. Sie
   können den Zugriff jederzeit in den Einstellungen Ihres Mac oder Apple TV erlauben oder widerrufen.
+- **Höhe (Mac-App):** Die Höhe oder Stadt, die Sie in den Einstellungen festlegen, wird nur auf Ihrem Mac gespeichert.
 - **Kein Netzwerk:** MoonToolX baut keine Netzwerkverbindungen auf. Alle Berechnungen nutzen Daten, die in der App
   enthalten sind.
 - **Kein Tracking:** keine Analyse, keine Werbung, kein Konto, keine Dienste Dritter.
